@@ -1,6 +1,7 @@
 .background {
-    background-color:#DCDCDC;
+    background-color:#F5F5F5;
 }
+
 
 .titles {
     color:#708090;
@@ -76,4 +77,9 @@ color:#64C4FF;
 .cadillac {
     color:#000000;
     font-family:Georgia;
+}
+
+
+.image {
+    width:500px;
 }
